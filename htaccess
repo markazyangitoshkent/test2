@@ -1,0 +1,20 @@
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex page112049776.html
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} /robots.txt
+RewriteCond "%{DOCUMENT_ROOT}/project21141036/robots_%{HTTP_HOST}.txt" -f
+RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
+RewriteRule ^oq$ page112072236.html [NC]
+RewriteRule ^oq/$ page112072236.html [NC]
+
+RewriteRule ^raxmat$ page114213006.html [NC]
+RewriteRule ^raxmat/$ page114213006.html [NC]
+
+RewriteRule ^raxmat2$ page114217326.html [NC]
+RewriteRule ^raxmat2/$ page114217326.html [NC]
+
+
